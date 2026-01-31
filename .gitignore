@@ -1,0 +1,14 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# SQLite database (auto-created at runtime)
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
